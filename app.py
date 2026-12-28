@@ -449,7 +449,7 @@ with tab_proof:
         f"""
 <div class="s-panel" style="padding-bottom:8px;">
   <div class="s-panel-title">Compliance rule proof trace</div>
-  <div class="s-panel-caption">Deterministic evaluation order — replaces fragile Java/Pellet reasoning from Lab 03</div>
+  <div class="s-panel-caption">Prioritized deterministic rule evaluation with auditable proof chain (zero JVM dependency)</div>
   {"".join(rule_rows)}
 </div>
 """,
