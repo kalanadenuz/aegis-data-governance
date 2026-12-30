@@ -4,6 +4,8 @@ Aegis combines an **Owlready2 OWL ontology**, a **pure-Python prioritized rule e
 
 ## Pipeline Architecture
 
+![Aegis Architecture](assets/architecture.png)
+
 `ProducerAgent` (`IngestRequest`) → `PolicyDispatcherAgent` (OWL classification + rules `R1`–`R8`) → `StorageAgent` (`eu-pii-vault`, `pci-vault`, `hipaa-vault`, `analytics-lake`, or `quarantine-blocked`) → `AuditorAgent` (`AuditVerdict`).
 
 ## Key Engineering Highlights
